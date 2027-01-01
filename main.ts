@@ -1,13 +1,7 @@
 import { stringify } from "csv-stringify/sync";
 
 type JsonValue =
-  | string
-  | number
-  | boolean
-  | null
-  | undefined
-  | JsonObject
-  | JsonValue[];
+  string | number | boolean | null | undefined | JsonObject | JsonValue[];
 
 interface JsonObject {
   [key: string]: JsonValue;

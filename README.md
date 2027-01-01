@@ -201,13 +201,7 @@ The following types are used by the library:
 
 ```tsx
 type JsonValue =
-  | string
-  | number
-  | boolean
-  | null
-  | undefined
-  | JsonObject
-  | JsonValue[];
+  string | number | boolean | null | undefined | JsonObject | JsonValue[];
 
 interface JsonObject {
   [key: string]: JsonValue;
